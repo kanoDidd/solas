@@ -1,0 +1,223 @@
+
+.time-page {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(ellipse at 50% 45%, #1a1425 0%, #0b0b0d 65%);
+  color: #efedf4;
+}
+
+.time-grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.13;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");
+}
+
+.time-header,
+.time-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 7%;
+}
+
+.time-header {
+  border-bottom: 1px solid #ffffff12;
+}
+
+.time-brand {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.time-brand span {
+  color: #b9a0ff;
+}
+
+.time-edition,
+.time-footer,
+.time-eyebrow,
+.time-stat-label,
+.ring-caption {
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: #898392;
+}
+
+.time-content {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.time-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #b9a0ff;
+}
+
+.time-live-dot {
+  height: 7px;
+  width: 7px;
+  border-radius: 50%;
+  background: #b9a0ff;
+  box-shadow: 0 0 12px #b9a0ff;
+  animation: time-pulse 2s infinite;
+}
+
+@keyframes time-pulse {
+  50% { opacity: 0.35; }
+}
+
+.time-date {
+  color: #aaa4b4;
+  font-size: 13px;
+  margin-top: 30px;
+}
+
+.time-clock {
+  font-size: clamp(65px, 12vw, 135px);
+  font-weight: 500;
+  letter-spacing: -8px;
+  line-height: 1;
+  margin: 20px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.time-subtitle {
+  font-size: 13px;
+  color: #898392;
+}
+
+.time-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 75px;
+  margin-top: 60px;
+}
+
+.time-ring {
+  width: 210px;
+  height: 210px;
+  position: relative;
+}
+
+.time-ring svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.ring-track,
+.ring-progress {
+  fill: none;
+  stroke-width: 2.5;
+}
+
+.ring-track {
+  stroke: #ffffff13;
+}
+
+.ring-progress {
+  stroke: #b9a0ff;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.8s linear;
+  filter: drop-shadow(0 0 6px #a78bfa88);
+}
+
+.ring-label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.ring-number {
+  font-size: 32px;
+  letter-spacing: -1px;
+  font-variant-numeric: tabular-nums;
+}
+
+.time-stat {
+  text-align: left;
+}
+
+.remaining-time {
+  color: #eeeaf6;
+  font-size: 36px;
+  letter-spacing: -2px;
+  margin: 18px 0 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+.time-stat-note {
+  color: #898392;
+  font-size: 11px;
+}
+
+.time-message {
+  margin-top: 65px;
+  color: #b4a5d0;
+  font-size: 14px;
+  line-height: 1.9;
+  font-style: italic;
+}
+
+.time-footer {
+  border-top: 1px solid #ffffff12;
+}
+
+@media (max-width: 650px) {
+  .time-header,
+  .time-footer {
+    padding: 23px 6%;
+  }
+
+  .time-edition,
+  .time-footer {
+    font-size: 8px;
+  }
+
+  .time-content {
+    padding: 65px 15px;
+  }
+
+  .time-clock {
+    letter-spacing: -4px;
+  }
+
+  .time-visual {
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 40px;
+  }
+
+  .time-stat {
+    text-align: center;
+  }
+
+  .time-message {
+    margin-top: 40px;
+  }
+}

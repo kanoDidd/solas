@@ -1,0 +1,200 @@
+
+.particle-stage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 45%, #17121f 0%, #0b0b0d 65%);
+}
+
+.particle-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+}
+
+.particle-title {
+  position: absolute;
+  top: 95px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  width: 90%;
+  pointer-events: none;
+}
+
+.particle-eyebrow {
+  color: #a78bfa;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.particle-title h1 {
+  font-size: clamp(30px, 5vw, 52px);
+  letter-spacing: -2px;
+  margin: 15px 0 8px;
+  color: #eeeaf6;
+}
+
+.particle-title p {
+  font-size: 12px;
+  color: #898490;
+}
+
+.particle-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 35px;
+  transform: translateX(-50%);
+  color: #77717f;
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.particle-controls-toggle {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  z-index: 3;
+  padding: 11px 15px;
+  border: 1px solid #393341;
+  border-radius: 5px;
+  color: #ddd4ef;
+  background: rgba(22, 19, 29, 0.85);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.particle-panel {
+  position: absolute;
+  z-index: 2;
+  right: 25px;
+  bottom: 70px;
+  width: 270px;
+  padding: 22px;
+  border: 1px solid #393341;
+  border-radius: 8px;
+  background: rgba(18, 16, 23, 0.91);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 15px 50px #0006;
+}
+
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #aaa2b6;
+  margin-bottom: 26px;
+}
+
+.panel-live {
+  color: #9be4bd;
+}
+
+.control-group {
+  margin-bottom: 24px;
+}
+
+.control-label {
+  display: flex;
+  justify-content: space-between;
+  color: #d4cfdc;
+  font-size: 11px;
+  margin-bottom: 12px;
+}
+
+.control-label span:last-child {
+  color: #b9a0ff;
+}
+
+.control-group input[type="range"] {
+  width: 100%;
+  accent-color: #a78bfa;
+  cursor: pointer;
+}
+
+.theme-options {
+  display: flex;
+  gap: 12px;
+}
+
+.theme-swatch {
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  outline: 1px solid transparent;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.theme-swatch.selected {
+  outline-color: white;
+  outline-offset: 3px;
+}
+
+.reset-button {
+  width: 100%;
+  background: #292431;
+  border: 1px solid #40374b;
+  color: #d8c9f6;
+  border-radius: 4px;
+  padding: 11px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.reset-button:hover,
+.particle-controls-toggle:hover {
+  background: #393047;
+}
+
+.particle-footer {
+  position: absolute;
+  left: 25px;
+  bottom: 25px;
+  color: #77717f;
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 1px;
+  pointer-events: none;
+}
+
+.particle-footer span {
+  margin-left: 15px;
+  color: #a78bfa;
+}
+
+@media (max-width: 600px) {
+  .particle-title {
+    top: 105px;
+  }
+
+  .particle-panel {
+    right: 12px;
+    bottom: 65px;
+    width: min(270px, calc(100% - 24px));
+  }
+
+  .particle-controls-toggle {
+    top: 18px;
+    right: 15px;
+  }
+
+  .particle-hint {
+    font-size: 8px;
+  }
+
+  .particle-footer {
+    display: none;
+  }
+}
