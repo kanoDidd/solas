@@ -1,75 +1,115 @@
-# React + TypeScript + Vite
+# SOLAS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### An open space for curiosity.
 
-Currently, two official plugins are available:
+SOLAS is an independent digital playground featuring interactive experiments, generative visuals, and little experiences built for the curious.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The internet could be more interesting. SOLAS is a small attempt at making it so.
 
-## React Compiler
+**[Explore the repository](https://github.com/kanoDidd/solas)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Experiments
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### 01 — Particle Playground
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+An interactive particle universe that responds to your presence.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- Dynamic particle movement and connections
+- Mouse-reactive particle physics
+- Click-triggered particle explosions
+- Adjustable particle density and animation speed
+- Multiple colour palettes
+- Immersive control panel
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 02 — Time Is Passing
 
+A quiet reminder that every second is unique.
+
+- Live digital clock
+- Real-time daily progress indicator
+- Animated progress ring
+- Countdown to the next day
+- Minimal dark interface
+
+### 03 — Coming soon
+
+### 04 — Coming soon
+
+---
+
+## Built With
+
+- React
+- TypeScript
+- Vite
+- CSS
+- HTML Canvas API
+
+## Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/kanoDidd/solas.git
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Enter the project directory:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+cd solas
 ```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## Project Structure
+
+```text
+solas/
+├── public/
+├── src/
+│   ├── App.tsx
+│   ├── App.css
+│   ├── ParticlePlayground.tsx
+│   ├── ParticlePlayground.css
+│   ├── TimeIsPassing.tsx
+│   └── TimeIsPassing.css
+├── index.html
+├── package.json
+└── README.md
+```
+
+## Roadmap
+
+- [x] Build the SOLAS homepage
+- [x] Create Particle Playground
+- [x] Create Time Is Passing
+- [ ] Create experiment 03
+- [ ] Create experiment 04
+- [ ] Add more immersive interactions
+- [ ] Improve mobile experience
+
+## Contributing
+
+SOLAS is an experimental personal project. Suggestions, ideas and contributions are welcome.
+
+## Author
+
+Created by [kanoDidd](https://github.com/kanoDidd).
+
+---
+
+*An open space for curiosity. Built one experiment at a time.*
